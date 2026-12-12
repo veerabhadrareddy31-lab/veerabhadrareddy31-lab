@@ -1,4 +1,9 @@
 
+<p align="center">
+  <img src="assets/profile-banner.png" width="100%" alt="Veera Bhadra GitHub Banner" />
+</p>
+
+
 # Hey, I'm Veera Bhadra 👋
 
 ### Aspiring AI & Full-Stack Developer | Python • AI • Automation • Web Development
